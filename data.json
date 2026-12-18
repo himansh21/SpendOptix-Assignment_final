@@ -1,0 +1,1656 @@
+[
+  {
+    "name": "JioHotstar",
+    "env": "OTT",
+    "raw": {
+      "property_name": "JioHotstar",
+      "type": "OTT",
+      "cpm_inr": "155",
+      "monthly_users": "350,000,000"
+    },
+    "cpm": 155,
+    "floor": 116,
+    "users": 350000000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Sports",
+      "Entertainment",
+      "Kids"
+    ],
+    "language": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi"
+    ],
+    "gender": [
+      52,
+      43,
+      5
+    ],
+    "age": [
+      22,
+      34,
+      23,
+      13,
+      8
+    ],
+    "income": [
+      14,
+      24,
+      32,
+      20,
+      10
+    ],
+    "metro": 38,
+    "affinity": [
+      "Cricket fans",
+      "Movie buffs",
+      "Young parents"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "DramaBox",
+    "env": "OTT",
+    "raw": {
+      "property_name": "DramaBox - Stream Drama Shorts",
+      "type": "OTT",
+      "cpm_inr": "155",
+      "monthly_users": "7,350,000"
+    },
+    "cpm": 155,
+    "floor": 116,
+    "users": 7350000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "Hindi",
+      "English"
+    ],
+    "gender": [
+      30,
+      65,
+      5
+    ],
+    "age": [
+      30,
+      38,
+      19,
+      9,
+      4
+    ],
+    "income": [
+      9,
+      20,
+      34,
+      25,
+      12
+    ],
+    "metro": 42,
+    "affinity": [
+      "Drama fans"
+    ],
+    "note": "Indian availability and ad formats unverified",
+    "flag": true
+  },
+  {
+    "name": "Aaj Tak",
+    "env": "OTT",
+    "raw": {
+      "property_name": "Hindi News:Aaj Tak Live TV App",
+      "type": "OTT",
+      "cpm_inr": "110",
+      "monthly_users": "15,000,000"
+    },
+    "cpm": 110,
+    "floor": 82,
+    "users": 15000000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "News"
+    ],
+    "language": [
+      "Hindi"
+    ],
+    "gender": [
+      58,
+      37,
+      5
+    ],
+    "age": [
+      18,
+      30,
+      25,
+      17,
+      10
+    ],
+    "income": [
+      8,
+      19,
+      34,
+      25,
+      14
+    ],
+    "metro": 30,
+    "affinity": [
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "ZEE5",
+    "env": "OTT",
+    "raw": {
+      "property_name": "ZEE5: Movies, TV Shows, Series",
+      "type": "OTT",
+      "cpm_inr": "180",
+      "monthly_users": "79,000,000"
+    },
+    "cpm": 180,
+    "floor": 135,
+    "users": 79000000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "Regional",
+      "Kids"
+    ],
+    "language": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi",
+      "Punjabi",
+      "Gujarati",
+      "Odia"
+    ],
+    "gender": [
+      41,
+      54,
+      5
+    ],
+    "age": [
+      24,
+      32,
+      23,
+      13,
+      8
+    ],
+    "income": [
+      11,
+      22,
+      33,
+      23,
+      11
+    ],
+    "metro": 35,
+    "affinity": [
+      "Movie buffs",
+      "Drama fans",
+      "Young parents"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Viki",
+    "env": "OTT",
+    "raw": {
+      "property_name": "Viki: Asian Dramas & Movies",
+      "type": "OTT",
+      "cpm_inr": "180",
+      "monthly_users": "800,000"
+    },
+    "cpm": 180,
+    "floor": 135,
+    "users": 800000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "English"
+    ],
+    "gender": [
+      23,
+      72,
+      5
+    ],
+    "age": [
+      38,
+      36,
+      16,
+      7,
+      3
+    ],
+    "income": [
+      15,
+      27,
+      32,
+      18,
+      8
+    ],
+    "metro": 55,
+    "affinity": [
+      "Drama fans"
+    ],
+    "note": "Indian ad availability unverified; subtitle languages not verified",
+    "flag": true
+  },
+  {
+    "name": "JioTV+",
+    "env": "OTT",
+    "raw": {
+      "property_name": "JioTV+: LiveTV & OTTs",
+      "type": "OTT",
+      "cpm_inr": "155",
+      "monthly_users": "18,000,000"
+    },
+    "cpm": 155,
+    "floor": 116,
+    "users": 18000000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "News",
+      "Sports"
+    ],
+    "language": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi"
+    ],
+    "gender": [
+      51,
+      44,
+      5
+    ],
+    "age": [
+      19,
+      31,
+      26,
+      15,
+      9
+    ],
+    "income": [
+      18,
+      28,
+      30,
+      17,
+      7
+    ],
+    "metro": 43,
+    "affinity": [
+      "Movie buffs",
+      "Cricket fans",
+      "News readers"
+    ],
+    "note": "OTT and CTV MAU identical; overlap unknown",
+    "flag": false
+  },
+  {
+    "name": "Sun NXT",
+    "env": "OTT",
+    "raw": {
+      "property_name": "Sun NXT - Live TV & Movies",
+      "type": "OTT",
+      "cpm_inr": "245",
+      "monthly_users": "12,500,000"
+    },
+    "cpm": 245,
+    "floor": 184,
+    "users": 12500000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "Regional"
+    ],
+    "language": [
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam"
+    ],
+    "gender": [
+      42,
+      53,
+      5
+    ],
+    "age": [
+      20,
+      31,
+      25,
+      15,
+      9
+    ],
+    "income": [
+      10,
+      21,
+      34,
+      24,
+      11
+    ],
+    "metro": 32,
+    "affinity": [
+      "Movie buffs",
+      "Drama fans"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Plex",
+    "env": "OTT",
+    "raw": {
+      "property_name": "Plex: Find Movies & TV Shows",
+      "type": "OTT",
+      "cpm_inr": "265",
+      "monthly_users": "200,000"
+    },
+    "cpm": 265,
+    "floor": 199,
+    "users": 200000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "English"
+    ],
+    "gender": [
+      60,
+      35,
+      5
+    ],
+    "age": [
+      24,
+      38,
+      23,
+      10,
+      5
+    ],
+    "income": [
+      22,
+      30,
+      28,
+      14,
+      6
+    ],
+    "metro": 58,
+    "affinity": [
+      "Movie buffs"
+    ],
+    "note": "Indian ad availability unverified",
+    "flag": true
+  },
+  {
+    "name": "Soda Reels",
+    "env": "OTT",
+    "raw": {
+      "property_name": "Soda Reels - Drama & show",
+      "type": "OTT",
+      "cpm_inr": "110",
+      "monthly_users": "150,000"
+    },
+    "cpm": 110,
+    "floor": 82,
+    "users": 150000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      32,
+      63,
+      5
+    ],
+    "age": [
+      34,
+      37,
+      18,
+      8,
+      3
+    ],
+    "income": [
+      8,
+      19,
+      33,
+      26,
+      14
+    ],
+    "metro": 40,
+    "affinity": [
+      "Drama fans"
+    ],
+    "note": "Indian availability unverified",
+    "flag": true
+  },
+  {
+    "name": "Fun Drama",
+    "env": "OTT",
+    "raw": {
+      "property_name": "Fun Drama - Watch Short Dramas",
+      "type": "OTT",
+      "cpm_inr": "155",
+      "monthly_users": "50,000"
+    },
+    "cpm": 155,
+    "floor": 116,
+    "users": 50000,
+    "platform": [
+      "Android",
+      "iOS",
+      "Web",
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      29,
+      66,
+      5
+    ],
+    "age": [
+      35,
+      36,
+      18,
+      8,
+      3
+    ],
+    "income": [
+      7,
+      18,
+      34,
+      27,
+      14
+    ],
+    "metro": 41,
+    "affinity": [
+      "Drama fans"
+    ],
+    "note": "Indian availability unverified",
+    "flag": true
+  },
+  {
+    "name": "Coolita Channel",
+    "env": "CTV",
+    "raw": {
+      "property_name": "Coolita Channel",
+      "type": "CTV",
+      "cpm_inr": "205",
+      "monthly_users": "2,000,000"
+    },
+    "cpm": 205,
+    "floor": 164,
+    "users": 2000000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      50,
+      45,
+      5
+    ],
+    "age": [
+      16,
+      30,
+      28,
+      17,
+      9
+    ],
+    "income": [
+      12,
+      24,
+      34,
+      21,
+      9
+    ],
+    "metro": 39,
+    "affinity": [
+      "Movie buffs"
+    ],
+    "note": "Indian ad availability unverified",
+    "flag": true
+  },
+  {
+    "name": "JioHotstar",
+    "env": "CTV",
+    "raw": {
+      "property_name": "JioHotstar",
+      "type": "CTV",
+      "cpm_inr": "220",
+      "monthly_users": "35,000,000"
+    },
+    "cpm": 220,
+    "floor": 176,
+    "users": 35000000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Sports",
+      "Entertainment",
+      "Kids"
+    ],
+    "language": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi"
+    ],
+    "gender": [
+      49,
+      46,
+      5
+    ],
+    "age": [
+      17,
+      30,
+      27,
+      17,
+      9
+    ],
+    "income": [
+      24,
+      30,
+      27,
+      14,
+      5
+    ],
+    "metro": 51,
+    "affinity": [
+      "Cricket fans",
+      "Movie buffs",
+      "Young parents"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "JioTV+",
+    "env": "CTV",
+    "raw": {
+      "property_name": "Jiotv+",
+      "type": "CTV",
+      "cpm_inr": "165",
+      "monthly_users": "18,000,000"
+    },
+    "cpm": 165,
+    "floor": 132,
+    "users": 18000000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "News",
+      "Sports"
+    ],
+    "language": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi"
+    ],
+    "gender": [
+      49,
+      46,
+      5
+    ],
+    "age": [
+      16,
+      29,
+      28,
+      17,
+      10
+    ],
+    "income": [
+      23,
+      29,
+      29,
+      14,
+      5
+    ],
+    "metro": 49,
+    "affinity": [
+      "Movie buffs",
+      "Cricket fans",
+      "News readers"
+    ],
+    "note": "OTT and CTV MAU identical; overlap unknown",
+    "flag": false
+  },
+  {
+    "name": "BrowseHere",
+    "env": "CTV",
+    "raw": {
+      "property_name": "Browser TV Web - BrowseHere",
+      "type": "CTV",
+      "cpm_inr": "220",
+      "monthly_users": "3,000,000"
+    },
+    "cpm": 220,
+    "floor": 176,
+    "users": 3000000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Display"
+    ],
+    "category": [
+      "Utilities"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      59,
+      36,
+      5
+    ],
+    "age": [
+      23,
+      36,
+      25,
+      11,
+      5
+    ],
+    "income": [
+      17,
+      27,
+      32,
+      17,
+      7
+    ],
+    "metro": 47,
+    "affinity": [
+      "Tech enthusiasts"
+    ],
+    "note": "Browser video ad supply unverified",
+    "flag": true
+  },
+  {
+    "name": "TCL Channel",
+    "env": "CTV",
+    "raw": {
+      "property_name": "TCL CHANNEL",
+      "type": "CTV",
+      "cpm_inr": "220",
+      "monthly_users": "3,500,000"
+    },
+    "cpm": 220,
+    "floor": 176,
+    "users": 3500000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      50,
+      45,
+      5
+    ],
+    "age": [
+      17,
+      30,
+      27,
+      17,
+      9
+    ],
+    "income": [
+      20,
+      29,
+      30,
+      15,
+      6
+    ],
+    "metro": 48,
+    "affinity": [
+      "Movie buffs"
+    ],
+    "note": "Indian ad availability unverified",
+    "flag": true
+  },
+  {
+    "name": "Jio Set-top Box",
+    "env": "CTV",
+    "raw": {
+      "property_name": "Jio Setup Box",
+      "type": "CTV",
+      "cpm_inr": "165",
+      "monthly_users": "15,000,000"
+    },
+    "cpm": 165,
+    "floor": 132,
+    "users": 15000000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "News",
+      "Sports"
+    ],
+    "language": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu"
+    ],
+    "gender": [
+      48,
+      47,
+      5
+    ],
+    "age": [
+      15,
+      28,
+      29,
+      18,
+      10
+    ],
+    "income": [
+      21,
+      29,
+      30,
+      15,
+      5
+    ],
+    "metro": 46,
+    "affinity": [
+      "Movie buffs",
+      "News readers",
+      "Cricket fans"
+    ],
+    "note": "Hardware is not a verified standalone ad property; possible JioTV+ overlap",
+    "flag": true
+  },
+  {
+    "name": "Xiaomi TV+",
+    "env": "CTV",
+    "raw": {
+      "property_name": "Xiaomi TV+: Watch Live TV",
+      "type": "CTV",
+      "cpm_inr": "245",
+      "monthly_users": "5,846,400"
+    },
+    "cpm": 245,
+    "floor": 196,
+    "users": 5846400,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "News"
+    ],
+    "language": [
+      "Hindi",
+      "English"
+    ],
+    "gender": [
+      52,
+      43,
+      5
+    ],
+    "age": [
+      20,
+      34,
+      26,
+      13,
+      7
+    ],
+    "income": [
+      16,
+      28,
+      33,
+      17,
+      6
+    ],
+    "metro": 48,
+    "affinity": [
+      "Movie buffs",
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Samsung TV Plus",
+    "env": "CTV",
+    "raw": {
+      "property_name": "SAMSUNG TV PLUS",
+      "type": "CTV",
+      "cpm_inr": "330",
+      "monthly_users": "8,000,000"
+    },
+    "cpm": 330,
+    "floor": 264,
+    "users": 8000000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "News"
+    ],
+    "language": [
+      "Hindi",
+      "English"
+    ],
+    "gender": [
+      49,
+      46,
+      5
+    ],
+    "age": [
+      16,
+      30,
+      28,
+      17,
+      9
+    ],
+    "income": [
+      29,
+      31,
+      25,
+      11,
+      4
+    ],
+    "metro": 57,
+    "affinity": [
+      "Movie buffs",
+      "News readers"
+    ],
+    "note": "High CPM flagged; retained as plausible premium CTV rate",
+    "flag": false
+  },
+  {
+    "name": "ZEE5",
+    "env": "CTV",
+    "raw": {
+      "property_name": "ZEE5: Movies, TV Shows, Series",
+      "type": "CTV",
+      "cpm_inr": "235",
+      "monthly_users": "7,500,000"
+    },
+    "cpm": 235,
+    "floor": 188,
+    "users": 7500000,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment",
+      "Regional",
+      "Kids"
+    ],
+    "language": [
+      "Hindi",
+      "English",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi",
+      "Punjabi",
+      "Gujarati",
+      "Odia"
+    ],
+    "gender": [
+      40,
+      55,
+      5
+    ],
+    "age": [
+      18,
+      30,
+      27,
+      16,
+      9
+    ],
+    "income": [
+      21,
+      29,
+      30,
+      15,
+      5
+    ],
+    "metro": 48,
+    "affinity": [
+      "Movie buffs",
+      "Drama fans",
+      "Young parents"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "MovieArk",
+    "env": "CTV",
+    "raw": {
+      "property_name": "MovieArk: Stream Movies & Live",
+      "type": "CTV",
+      "cpm_inr": "220",
+      "monthly_users": "1,245,600"
+    },
+    "cpm": 220,
+    "floor": 176,
+    "users": 1245600,
+    "platform": [
+      "CTV/Smart TV"
+    ],
+    "media": [
+      "Video"
+    ],
+    "category": [
+      "Entertainment"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      51,
+      44,
+      5
+    ],
+    "age": [
+      21,
+      34,
+      25,
+      13,
+      7
+    ],
+    "income": [
+      13,
+      25,
+      33,
+      20,
+      9
+    ],
+    "metro": 43,
+    "affinity": [
+      "Movie buffs"
+    ],
+    "note": "Indian availability unverified",
+    "flag": true
+  },
+  {
+    "name": "Moneycontrol",
+    "env": "Web",
+    "raw": {
+      "property_name": "moneycontrol.com",
+      "type": "Web",
+      "cpm_inr": "85",
+      "monthly_users": "44,860,000"
+    },
+    "cpm": 85,
+    "floor": 59,
+    "users": 44860000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "Finance",
+      "News"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      69,
+      26,
+      5
+    ],
+    "age": [
+      15,
+      34,
+      30,
+      15,
+      6
+    ],
+    "income": [
+      29,
+      32,
+      25,
+      10,
+      4
+    ],
+    "metro": 58,
+    "affinity": [
+      "Investors",
+      "Auto intenders"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "NewsBytes",
+    "env": "Web",
+    "raw": {
+      "property_name": "newsbytesapp.com",
+      "type": "Web",
+      "cpm_inr": "80",
+      "monthly_users": "15,000,000"
+    },
+    "cpm": 80,
+    "floor": 56,
+    "users": 15000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "News"
+    ],
+    "language": [
+      "English",
+      "Hindi"
+    ],
+    "gender": [
+      56,
+      39,
+      5
+    ],
+    "age": [
+      30,
+      37,
+      20,
+      9,
+      4
+    ],
+    "income": [
+      15,
+      26,
+      32,
+      19,
+      8
+    ],
+    "metro": 52,
+    "affinity": [
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Cricbuzz",
+    "env": "Web",
+    "raw": {
+      "property_name": "cricbuzz.com",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "60,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 60000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "Sports"
+    ],
+    "language": [
+      "English",
+      "Hindi",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Bengali",
+      "Marathi"
+    ],
+    "gender": [
+      77,
+      18,
+      5
+    ],
+    "age": [
+      32,
+      35,
+      20,
+      9,
+      4
+    ],
+    "income": [
+      10,
+      22,
+      34,
+      23,
+      11
+    ],
+    "metro": 34,
+    "affinity": [
+      "Cricket fans"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Navbharat Times",
+    "env": "Web",
+    "raw": {
+      "property_name": "navbharattimes.indiatimes.com",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "40,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 40000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "News",
+      "Regional"
+    ],
+    "language": [
+      "Hindi"
+    ],
+    "gender": [
+      57,
+      38,
+      5
+    ],
+    "age": [
+      20,
+      31,
+      25,
+      15,
+      9
+    ],
+    "income": [
+      9,
+      21,
+      34,
+      24,
+      12
+    ],
+    "metro": 37,
+    "affinity": [
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "LearnCBSE",
+    "env": "Web",
+    "raw": {
+      "property_name": "learncbse.in",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "10,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 10000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "Education"
+    ],
+    "language": [
+      "English"
+    ],
+    "gender": [
+      42,
+      53,
+      5
+    ],
+    "age": [
+      46,
+      24,
+      18,
+      8,
+      4
+    ],
+    "income": [
+      9,
+      22,
+      35,
+      23,
+      11
+    ],
+    "metro": 34,
+    "affinity": [
+      "Students",
+      "Young parents"
+    ],
+    "note": "Adult age distribution conditional; minors not measured",
+    "flag": false
+  },
+  {
+    "name": "Hindustan Times",
+    "env": "Web",
+    "raw": {
+      "property_name": "hindustantimes.com",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "60,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 60000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "News",
+      "Lifestyle"
+    ],
+    "language": [
+      "English"
+    ],
+    "gender": [
+      51,
+      44,
+      5
+    ],
+    "age": [
+      25,
+      34,
+      23,
+      12,
+      6
+    ],
+    "income": [
+      20,
+      29,
+      30,
+      15,
+      6
+    ],
+    "metro": 55,
+    "affinity": [
+      "News readers",
+      "Auto intenders"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Live Hindustan",
+    "env": "Web",
+    "raw": {
+      "property_name": "livehindustan.com",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "45,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 45000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "News",
+      "Regional"
+    ],
+    "language": [
+      "Hindi"
+    ],
+    "gender": [
+      56,
+      39,
+      5
+    ],
+    "age": [
+      22,
+      31,
+      25,
+      14,
+      8
+    ],
+    "income": [
+      6,
+      16,
+      33,
+      28,
+      17
+    ],
+    "metro": 25,
+    "affinity": [
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Jagran",
+    "env": "Web",
+    "raw": {
+      "property_name": "jagran.com",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "50,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 50000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "News",
+      "Regional"
+    ],
+    "language": [
+      "Hindi"
+    ],
+    "gender": [
+      55,
+      40,
+      5
+    ],
+    "age": [
+      21,
+      31,
+      25,
+      15,
+      8
+    ],
+    "income": [
+      7,
+      17,
+      34,
+      27,
+      15
+    ],
+    "metro": 27,
+    "affinity": [
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Eenadu",
+    "env": "Web",
+    "raw": {
+      "property_name": "eenadu.net",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "20,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 20000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "News",
+      "Regional"
+    ],
+    "language": [
+      "Telugu"
+    ],
+    "gender": [
+      54,
+      41,
+      5
+    ],
+    "age": [
+      19,
+      30,
+      26,
+      16,
+      9
+    ],
+    "income": [
+      8,
+      19,
+      35,
+      25,
+      13
+    ],
+    "metro": 29,
+    "affinity": [
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  },
+  {
+    "name": "Aaj Tak",
+    "env": "Web",
+    "raw": {
+      "property_name": "aajtak.in",
+      "type": "Web",
+      "cpm_inr": "70",
+      "monthly_users": "70,000,000"
+    },
+    "cpm": 70,
+    "floor": 49,
+    "users": 70000000,
+    "platform": [
+      "Web"
+    ],
+    "media": [
+      "Display",
+      "Video"
+    ],
+    "category": [
+      "News"
+    ],
+    "language": [
+      "Hindi"
+    ],
+    "gender": [
+      57,
+      38,
+      5
+    ],
+    "age": [
+      22,
+      32,
+      24,
+      14,
+      8
+    ],
+    "income": [
+      8,
+      19,
+      34,
+      25,
+      14
+    ],
+    "metro": 31,
+    "affinity": [
+      "News readers"
+    ],
+    "note": "",
+    "flag": false
+  }
+]
